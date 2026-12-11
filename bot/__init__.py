@@ -1,0 +1,1 @@
+# Favourite Bot package
