@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Favourite — Football Manager</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <!-- Верхняя панель -->
+        <header class="top-bar">
+            <div class="top-left">
+                <div class="club-logo">F</div>
+                <div class="club-info">
+                    <div class="club-name">Favourite FC</div>
+                    <div class="club-meta">Дивизион 1 • Сезон 1</div>
+                </div>
+            </div>
+            <div class="top-right">
+                <div class="balance">
+                    <span class="gold-icon">◆</span>
+                    <span id="balance">12 450 000</span>
+                </div>
+                <button class="btn-icon" id="btn-profile" title="Профиль">👤</button>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <!-- Левое меню навигации -->
+            <nav class="sidebar">
+                <button class="nav-btn active" data-page="home">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-label">Главная</span>
+                </button>
+                <button class="nav-btn" data-page="squad">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Состав</span>
+                </button>
+                <button class="nav-btn" data-page="matches">
+                    <span class="nav-icon">⚽</span>
+                    <span class="nav-label">Матчи</span>
+                </button>
+                <button class="nav-btn" data-page="table">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Таблица</span>
+                </button>
+                <button class="nav-btn" data-page="transfers">
+                    <span class="nav-icon">🔄</span>
+                    <span class="nav-label">Трансферы</span>
+                </button>
+                <button class="nav-btn" data-page="finance">
+                    <span class="nav-icon">💰</span>
+                    <span class="nav-label">Финансы</span>
+                </button>
+                <button class="nav-btn" data-page="stadium">
+                    <span class="nav-icon">🏟️</span>
+                    <span class="nav-label">Стадион</span>
+                </button>
+                <button class="nav-btn" data-page="settings">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Настройки</span>
+                </button>
+            </nav>
+
+            <!-- Контент -->
+            <main class="content" id="content">
+                <!-- Страницы подгружаются через JS -->
+            </main>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
