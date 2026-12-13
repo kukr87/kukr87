@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <!-- Force desktop layout on phones -->
+    <meta name="viewport" content="width=1200, initial-scale=0.3, maximum-scale=3.0, user-scalable=yes">
+    <title>Favourite FC — Football Manager</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="css/style.css?v=2.2.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="ht-theme">
+    <div class="app site-shell">
+        <!-- Top ad / spacer like Hattrick -->
+        <div class="banner-slot banner-top" id="banner-top">
+            <span class="banner-label">Реклама</span>
+        </div>
+
+        <header class="top-bar">
+            <div class="top-left">
+                <div class="club-logo">F</div>
+                <div class="club-info">
+                    <div class="club-name">Favourite FC</div>
+                    <div class="club-meta" id="club-meta">Дивизион 1 • Сезон 1</div>
+                </div>
+            </div>
+            <div class="top-center">
+                <span class="top-chip" id="top-status">Сезон 1 · Неделя 5</span>
+            </div>
+            <div class="top-right">
+                <button class="btn-icon top-mail" id="btn-mail" title="Почта" onclick="navigate('mail')">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg>
+                    <span class="mail-badge" id="mail-badge">2</span>
+                </button>
+                <div class="balance">
+                    <span class="gold-icon">◆</span>
+                    <span id="balance">12 450 000</span>
+                </div>
+                <button class="btn-icon mgr-badge-btn" id="btn-profile" title="Manager" onclick="navigate('manager')">
+                    <span id="mgr-badge"></span>
+                </button>
+            </div>
+        </header>
+
+        <div class="main-layout three-col">
+            <nav class="sidebar sidebar-left" id="sidebar"></nav>
+            <main class="content" id="content"></main>
+            <aside class="sidebar sidebar-right" id="sidebar-right"></aside>
+        </div>
+
+        <!-- Bottom ad / spacer -->
+        <div class="banner-slot banner-bottom" id="banner-bottom">
+            <span class="banner-label">Реклама</span>
+        </div>
+        <footer class="site-footer">
+            Favourite FC · <a href="#" onclick="navigate('forum');return false;">Форум</a> ·
+            <a href="#" onclick="navigate('mail');return false;">Почта</a> ·
+            <a href="#" onclick="navigate('settings');return false;">Настройки</a>
+        </footer>
+    </div>
+    <script src="js/faces.js?v=2.2"></script>
+    <script src="js/app.js?v=2.2.0"></script>
+</body>
+</html>
